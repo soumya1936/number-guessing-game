@@ -1,4 +1,4 @@
-# Number Guessing Game 🎲
+# Number Guessing Game 
 
 A simple Python project where the program generates a random number and the user has to guess it.  
 It gives hints if the guess is too high or too low and keeps track of the number of attempts.
